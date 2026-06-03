@@ -28,6 +28,9 @@ This repo focuses on **clear explanations, real commands, and proper workflow** 
 
 ---
 
+<img width="1330" height="810" alt="image" src="https://github.com/user-attachments/assets/74a33e2a-0e5e-450b-a70a-d04039a8c43a" />
+
+
 ## 📂 Repository Structure
 ```text
 github-basics-guide/
